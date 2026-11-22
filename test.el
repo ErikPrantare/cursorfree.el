@@ -61,7 +61,7 @@
   (funcall (oref parameters setup))
   (insert (oref (oref parameters before) string))
   (goto-char (seq-first (oref (oref parameters before) points)))
-  (multiple-cursors-mode 0)
+  (multiple-cursors-mode -1)
   (seq-doseq (point (seq-rest (oref (oref parameters before) points)))
     (mc/create-fake-cursor-at-point)
     (goto-char point)))

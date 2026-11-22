@@ -56,7 +56,7 @@ If invoking FUNCTION causes an error, no cursor is created."
       ;; to ensure that everything is performed in the correct context.
       (lambda (_)
         (when (fboundp 'multiple-cursors-mode)
-          (multiple-cursors-mode 0))
+          (multiple-cursors-mode -1))
         (when (> (seq-length targets) 1)
           (if (and (fboundp 'mc/create-fake-cursor-at-point)
                    (fboundp 'multiple-cursors-mode))
