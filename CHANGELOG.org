@@ -1,3 +1,7 @@
+* NEXT
+- Changed commands "title", "upcase" and "downcase" to "format title",
+  "format upcase" and "format downcase".
+
 * 1.1.0 [2026-10-18 Sun]
 - New minor mode ~cursorfree-phony-mode~ for enabling and disabling
   the phony command language.
